@@ -10,9 +10,9 @@ This wiki is the reviewer guide to my public portfolio in customer success opera
 - [2027 crypto and global fintech events for BDM](https://github.com/floragois/fintech-operations-portfolio/blob/main/projects/BDM-2027-Crypto-Fintech-Events.md)
 - [Operations library: CS Ops, CSM, BDM, KYC/Fraud](https://github.com/floragois/fintech-operations-portfolio/tree/main/library)
 - [Customer support macros only](https://github.com/floragois/fintech-operations-portfolio/tree/main/library/macros)
-- [LATAM P2P and merchant growth case](https://github.com/floragois/fintech-operations-portfolio/blob/main/projects/LATAM-P2P-BD-Case.md)
-- [Stablecoin product launch example](https://github.com/floragois/fintech-operations-portfolio/blob/main/projects/LATAM-Stablecoin-Launch-Case.md)
-- [BD pipeline and sales roadmap](https://github.com/floragois/fintech-operations-portfolio/blob/main/projects/BD-Sales-Roadmap.md)
+- [LATAM P2P and merchant growth case](https://github.com/floragois/fintech-operations-portfolio/blob/main/projects/LATAM-P2P-Growth-Case.md)
+- [Stablecoin product launch example](https://github.com/floragois/fintech-operations-portfolio/blob/main/projects/LATAM-Stablecoin-Launch-Plan.md)
+- [BD pipeline and sales roadmap](https://github.com/floragois/fintech-operations-portfolio/blob/main/projects/BD-Volume-and-Sales-Roadmap.md)
 
 ## How to read the work
 
